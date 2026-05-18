@@ -1,0 +1,4 @@
+requests
+pymysql
+faiss-cpu
+sentence-transformers

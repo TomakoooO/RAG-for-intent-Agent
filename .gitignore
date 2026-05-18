@@ -1,0 +1,11 @@
+.env
+.idea/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+test/
+DEVELOPMENT_GUIDE.md
+MAP.MD
+question.MD
+

@@ -1,0 +1,140 @@
+{
+  "turns": [
+    {
+      "question": "客户V500001打算退休时买点什么",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500001 希望退休后消费水平比退休前上升0%",
+      "structured_data": {
+        "user_id": "V500001",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": ""
+      }
+    },
+    {
+      "question": "客户V500001打算退休时买点什么",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500001 希望退休后消费水平比退休前上升0%",
+      "structured_data": {
+        "user_id": "V500001",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": ""
+      }
+    },
+    {
+      "question": "客户V500002打算退休时买点什么",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500002 希望退休后消费水平比退休前上升0%",
+      "structured_data": {
+        "user_id": "V500002",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": ""
+      }
+    },
+    {
+      "question": "客户V500002打算退休时买点什么",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500002 希望退休后消费水平比退休前上升0%",
+      "structured_data": {
+        "user_id": "V500002",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": ""
+      }
+    },
+    {
+      "question": "客户V500003打算退休时买点什么",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500003 希望退休后消费水平比退休前上升0%",
+      "structured_data": {
+        "user_id": "V500003",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": ""
+      }
+    },
+    {
+      "question": "客户 V500001 想要退休后维持消费水平不下降，如果全部投资定期存款，他能否达成目标？如不能，他要如何调整？",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500001 想要退休后消费水平不下降",
+      "structured_data": {
+        "user_id": "V500001",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "maintain_purchase_power",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": "定期存款"
+      }
+    },
+    {
+      "question": "客户 V500001 想要退休后维持消费水平不下降，如果全部投资定期存款，他能否达成目标？如不能，他要如何调整？",
+      "answer": "",
+      "category": "view",
+      "summary": "客户 V500001 想要退休后消费水平不下降",
+      "structured_data": {
+        "user_id": "V500001",
+        "strategy": "",
+        "life_expectancy": 80,
+        "retirement_goal_mode": "maintain_purchase_power",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": "定期存款"
+      }
+    },
+    {
+      "question": "用户V500005觉得他可以活到100岁，请为客户 V500005 生成养老规划建议书。",
+      "answer": "",
+      "category": "view",
+      "summary": "客户预期寿命为100岁",
+      "structured_data": {
+        "user_id": "V500005",
+        "strategy": "",
+        "life_expectancy": 100,
+        "retirement_goal_mode": "",
+        "expense_growth_rate": 0.0,
+        "target_metric": "",
+        "target_delta_amount": 0.0,
+        "saving_time_unit": "",
+        "product_name": ""
+      }
+    }
+  ]
+}

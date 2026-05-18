@@ -1,0 +1,802 @@
+[
+  {
+    "query": "查一下所有客户的年龄",
+    "normalized_query": "查一下所有客户的年龄",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "净资产是多少",
+    "normalized_query": "净资产是多少",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "收入支出明细",
+    "normalized_query": "收入支出明细",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "养老金发放情况",
+    "normalized_query": "养老金发放情况",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "客户总数有多少",
+    "normalized_query": "客户总数有多少",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "平均年龄是多少",
+    "normalized_query": "平均年龄是多少",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "高净值客户名单",
+    "normalized_query": "高净值客户名单",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "本月总收入",
+    "normalized_query": "本月总收入",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "上月总支出",
+    "normalized_query": "上月总支出",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "60岁以上客户数量",
+    "normalized_query": "<num>岁以上客户数量",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "资产大于100万的人",
+    "normalized_query": "资产大于<num>万的人",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "最近一笔养老金记录",
+    "normalized_query": "最近一笔养老金记录",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "客户性别分布",
+    "normalized_query": "客户性别分布",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "年收入超过50万的客户",
+    "normalized_query": "年收入超过<num>万的客户",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "负债总额",
+    "normalized_query": "负债总额",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "理财产品的持有量",
+    "normalized_query": "理财产品的持有量",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "存款余额汇总",
+    "normalized_query": "存款余额汇总",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "信用卡欠款情况",
+    "normalized_query": "信用卡欠款情况",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "社保缴纳基数查询",
+    "normalized_query": "社保缴纳基数查询",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "基本个人信息表",
+    "normalized_query": "基本个人信息表",
+    "intent": "DB_Query_Base"
+  },
+  {
+    "query": "查一下我的点赞次数",
+    "normalized_query": "查一下我的点赞次数",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "最近收藏了多少条内容",
+    "normalized_query": "最近收藏了多少条内容",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "统计下本周的浏览记录",
+    "normalized_query": "统计下本周的浏览记录",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "看看我一共点了多少次赞",
+    "normalized_query": "看看我一共点了多少次赞",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "我的收藏列表总数是多少",
+    "normalized_query": "我的收藏列表总数是多少",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "查询历史操作日志",
+    "normalized_query": "查询历史操作日志",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "我这月发了多少动态",
+    "normalized_query": "我这月发了多少动态",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "统计一下分享次数",
+    "normalized_query": "统计一下分享次数",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "查看我的评论记录数量",
+    "normalized_query": "查看我的评论记录数量",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "帮我数数有多少次转发",
+    "normalized_query": "帮我数数有多少次转发",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "我的点赞数据是多少",
+    "normalized_query": "我的点赞数据是多少",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "收藏行为统计一下",
+    "normalized_query": "收藏行为统计一下",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "看看最近的点击记录",
+    "normalized_query": "看看最近的点击记录",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "统计下互动总量",
+    "normalized_query": "统计下互动总量",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "查询点赞明细",
+    "normalized_query": "查询点赞明细",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "我的收藏数量",
+    "normalized_query": "我的收藏数量",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "浏览时长统计",
+    "normalized_query": "浏览时长统计",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "操作记录查询",
+    "normalized_query": "操作记录查询",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "点赞频率分析",
+    "normalized_query": "点赞频率分析",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "查看行为轨迹",
+    "normalized_query": "查看行为轨迹",
+    "intent": "DB_Query_Action"
+  },
+  {
+    "query": "查一下买过A产品的客户里，哪些是VIP会员",
+    "normalized_query": "查一下买过a产品的客户里，哪些是vip会员",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "把用户的基本信息和最近一个月的浏览记录连起来看看",
+    "normalized_query": "把用户的基本信息和最近一个月的浏览记录连起来看看",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "统计下每个地区用户的平均消费金额和注册时长",
+    "normalized_query": "统计下每个地区用户的平均消费金额和注册时长",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "找出那些既买了手机又买了耳机的用户画像",
+    "normalized_query": "找出那些既买了手机又买了耳机的用户画像",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "关联订单表和退货表，看下退款率高的产品有哪些",
+    "normalized_query": "关联订单表和退货表，看下退款率高的产品有哪些",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "把员工表和考勤表拼一下，算出上个月迟到最多的人",
+    "normalized_query": "把员工表和考勤表拼一下，算出上个月迟到最多的人",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "查询同时拥有两个以上活跃账号的用户详情",
+    "normalized_query": "查询同时拥有两个以上活跃账号的用户详情",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "结合用户年龄层和销售数据，分析哪个年龄段贡献最大",
+    "normalized_query": "结合用户年龄层和销售数据，分析哪个年龄段贡献最大",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "把商品分类表和实际购买记录结合起来，看哪类卖得最好",
+    "normalized_query": "把商品分类表和实际购买记录结合起来，看哪类卖得最好",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "查找近半年登录过但没下单的用户基础信息",
+    "normalized_query": "查找近半年登录过但没下单的用户基础信息",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "关联客服工单表和用户表，看投诉最多的用户群体特征",
+    "normalized_query": "关联客服工单表和用户表，看投诉最多的用户群体特征",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "把活动参与表和积分表连起来，算出高活跃用户的平均积分",
+    "normalized_query": "把活动参与表和积分表连起来，算出高活跃用户的平均积分",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "查询同时订阅了新闻和科技频道的用户基本信息",
+    "normalized_query": "查询同时订阅了新闻和科技频道的用户基本信息",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "结合地理位置数据和消费习惯，找出高价值潜在客户",
+    "normalized_query": "结合地理位置数据和消费习惯，找出高价值潜在客户",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "把设备使用日志和用户注册信息关联，分析新用户留存情况",
+    "normalized_query": "把设备使用日志和用户注册信息关联，分析新用户留存情况",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "统计不同渠道来源用户的平均客单价和复购次数",
+    "normalized_query": "统计不同渠道来源用户的平均客单价和复购次数",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "关联支付记录和物流状态，看哪种支付方式发货最快",
+    "normalized_query": "关联支付记录和物流状态，看哪种支付方式发货最快",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "找出同时使用iOS和Android设备的用户基础资料",
+    "normalized_query": "找出同时使用ios和android设备的用户基础资料",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "把用户反馈表和产品质量表连起来，定位主要问题点",
+    "normalized_query": "把用户反馈表和产品质量表连起来，定位主要问题点",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "查询过去一年内购买过三次以上且评分高于4分的用户",
+    "normalized_query": "查询过去一年内购买过三次以上且评分高于<num>分的用户",
+    "intent": "DB_Query_Join"
+  },
+  {
+    "query": "我今年35岁，计划60岁退休，每月需要5000元生活费，假设通胀率2%，算一下退休后总共要准备多少钱",
+    "normalized_query": "我今年<num>岁，计划<num>岁退休，每月需要<num>元生活费，假设通胀率<percent>，算一下退休后总共要准备多少钱",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "帮我算算，如果每年存1万块，年利率3%，复利计算，20年后本息一共多少",
+    "normalized_query": "帮我算算，如果每年存<num>万块，年利率<percent>，复利计算，<num>年后本息一共多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "养老金缺口怎么算？我现在月薪8000，预计退休后能领3000，差额部分按20年寿命和3%通胀折现",
+    "normalized_query": "养老金缺口怎么算？我现在月薪<num>，预计退休后能领<num>，差额部分按<num>年寿命和<percent>通胀折现",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "我想提前退休，现在存款100万，每年支出10万，投资回报率4%，大概能支撑多少年",
+    "normalized_query": "我想提前退休，现在存款<num>万，每年支出<num>万，投资回报率<percent>，大概能支撑多少年",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "分段通胀怎么算？前10年通胀2%，后10年通胀4%，现在的100万购买力相当于多少",
+    "normalized_query": "分段通胀怎么算？前<num>年通胀<percent>，后<num>年通胀<percent>，现在的<num>万购买力相当于多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "房贷计算器，贷款100万，期限30年，利率4.2%，等额本息每月还多少",
+    "normalized_query": "房贷计算器，贷款<num>万，期限<num>年，利率<percent>，等额本息每月还多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "教育金规划，孩子现在0岁，18岁上大学，每年学费5万，假设通胀3%，现在需要一次性投入多少",
+    "normalized_query": "教育金规划，孩子现在<num>岁，<num>岁上大学，每年学费<num>万，假设通胀<percent>，现在需要一次性投入多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "如果我每个月定投2000元到指数基金，年化收益8%，坚持30年，终值是多少",
+    "normalized_query": "如果我每个月定投<num>元到指数基金，年化收益<percent>，坚持<num>年，终值是多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "退休年龄延迟到65岁，对养老金总额影响多大？当前政策下60岁退休可领3000/月，65岁退休系数增加20%",
+    "normalized_query": "退休年龄延迟到<num>岁，对养老金总额影响多大？当前政策下<num>岁退休可领<num>/月，<num>岁退休系数增加<percent>",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "通货膨胀侵蚀问题，现金存放银行活期，实际收益率负2%，100万本金10年后剩多少购买力",
+    "normalized_query": "通货膨胀侵蚀问题，现金存放银行活期，实际收益率负<percent>，<num>万本金<num>年后剩多少购买力",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "单利和复利区别，10万本金，5年期，年利率5%，两种算法结果差多少",
+    "normalized_query": "单利和复利区别，<num>万本金，<num>年期，年利率<percent>，两种算法结果差多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "我需要攒够500万养老，目前已有50万，剩余年限25年，目标年化收益6%，每月需追加投入多少",
+    "normalized_query": "我需要攒够<num>万养老，目前已有<num>万，剩余年限<num>年，目标年化收益<percent>，每月需追加投入多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "社保替代率计算，退休前工资1万，退休后养老金4000，替代率是多少，是否满足70%标准",
+    "normalized_query": "社保替代率计算，退休前工资<num>万，退休后养老金<num>，替代率是多少，是否满足<percent>标准",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "提前还贷划算吗？剩余贷款50万，利率5%，手头有50万现金，理财收益3%，哪种方式更省钱",
+    "normalized_query": "提前还贷划算吗？剩余贷款<num>万，利率<percent>，手头有<num>万现金，理财收益<percent>，哪种方式更省钱",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "多子女家庭的教育资金池，两个娃分别5岁和8岁，大学费用预估各30万，通胀3%，现在需备付多少",
+    "normalized_query": "多子女家庭的教育资金池，两个娃分别<num>岁和<num>岁，大学费用预估各<num>万，通胀<percent>，现在需备付多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "年金险IRR计算，总保费10万，从第10年开始每年领1.5万，领20年，内部收益率是多少",
+    "normalized_query": "年金险irr计算，总保费<num>万，从第<num>年开始每年领<num>万，领<num>年，内部收益率是多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "紧急备用金测算，月收入1.5万，固定支出8000，建议保留几个月的现金流，按6个月算具体金额",
+    "normalized_query": "紧急备用金测算，月收入<num>万，固定支出<num>，建议保留几个月的现金流，按<num>个月算具体金额",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "汇率波动对海外资产的影响，持有10万美元，美元兑人民币汇率从6.5变到7.2，人民币计价增值多少",
+    "normalized_query": "汇率波动对海外资产的影响，持有<num>万美元，美元兑人民币汇率从<num>变到<num>，人民币计价增值多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "税收递延型养老保险，年缴上限1.2万，缴费期15年，领取时税率10%，相比普通储蓄节税多少",
+    "normalized_query": "税收递延型养老保险，年缴上限<num>万，缴费期<num>年，领取时税率<percent>，相比普通储蓄节税多少",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "长寿风险对冲，假设人均寿命85岁，我60岁退休，若活到95岁，养老金账户余额不足时的补充方案估算",
+    "normalized_query": "长寿风险对冲，假设人均寿命<num>岁，我<num>岁退休，若活到<num>岁，养老金账户余额不足时的补充方案估算",
+    "intent": "Math_Calculate"
+  },
+  {
+    "query": "下个月我大概率会买啥",
+    "normalized_query": "下个月我大概率会买啥",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "预测一下我近期的购物倾向",
+    "normalized_query": "预测一下我近期的购物倾向",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "根据我的历史数据，猜猜下次买什么",
+    "normalized_query": "根据我的历史数据，猜猜下次买什么",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "未来一周我最可能下单的商品是啥",
+    "normalized_query": "未来一周我最可能下单的商品是啥",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "帮我分析一下我接下来会关注哪些产品",
+    "normalized_query": "帮我分析一下我接下来会关注哪些产品",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "依我看，下期我会入手哪个品类",
+    "normalized_query": "依我看，下期我会入手哪个品类",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "推测一下我的下一个购买目标",
+    "normalized_query": "推测一下我的下一个购买目标",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "基于过往行为，预判我下一步的消费",
+    "normalized_query": "基于过往行为，预判我下一步的消费",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "我最近可能会回购什么东西",
+    "normalized_query": "我最近可能会回购什么东西",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "看看系统推荐我接下来该买啥",
+    "normalized_query": "看看系统推荐我接下来该买啥",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "预测我的下一次消费决策",
+    "normalized_query": "预测我的下一次消费决策",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "根据记录，我下期最可能选哪款",
+    "normalized_query": "根据记录，我下期最可能选哪款",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "分析下我接下来的购物热点",
+    "normalized_query": "分析下我接下来的购物热点",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "猜一猜我下次会点击哪个商品",
+    "normalized_query": "猜一猜我下次会点击哪个商品",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "我的消费趋势显示下期会买啥",
+    "normalized_query": "我的消费趋势显示下期会买啥",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "预估我近期的高频购买品类",
+    "normalized_query": "预估我近期的高频购买品类",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "从数据看，我下一步会入手什么",
+    "normalized_query": "从数据看，我下一步会入手什么",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "判断一下我最近的潜在购买意向",
+    "normalized_query": "判断一下我最近的潜在购买意向",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "系统觉得我下期会挑哪个宝贝",
+    "normalized_query": "系统觉得我下期会挑哪个宝贝",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "依据画像，预测我的下一笔订单",
+    "normalized_query": "依据画像，预测我的下一笔订单",
+    "intent": "Behavior_Predict"
+  },
+  {
+    "query": "怎么配置资产才能收益最大化",
+    "normalized_query": "怎么配置资产才能收益最大化",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "我想降低投资组合的风险波动",
+    "normalized_query": "我想降低投资组合的风险波动",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "养老钱该怎么分配才安全",
+    "normalized_query": "养老钱该怎么分配才安全",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "帮我设计一个抗通胀的资产配置方案",
+    "normalized_query": "帮我设计一个抗通胀的资产配置方案",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "长期持有哪种组合最稳",
+    "normalized_query": "长期持有哪种组合最稳",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "如何平衡股票和债券的比例",
+    "normalized_query": "如何平衡股票和债券的比例",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "针对长寿风险有什么好的配置建议",
+    "normalized_query": "针对长寿风险有什么好的配置建议",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "我的目标是保本，该怎么选产品",
+    "normalized_query": "我的目标是保本，该怎么选产品",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "高净值人群的资产配置思路",
+    "normalized_query": "高净值人群的资产配置思路",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "怎样分散投资才能睡得安稳",
+    "normalized_query": "怎样分散投资才能睡得安稳",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "推荐几个低风险的理财组合",
+    "normalized_query": "推荐几个低风险的理财组合",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "我想做全球资产配置，有什么建议",
+    "normalized_query": "我想做全球资产配置，有什么建议",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "保守型投资者适合什么策略",
+    "normalized_query": "保守型投资者适合什么策略",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "激进型风格怎么调整更合理",
+    "normalized_query": "激进型风格怎么调整更合理",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "中年人的财富保值增值方案",
+    "normalized_query": "中年人的财富保值增值方案",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "退休后的现金流怎么安排",
+    "normalized_query": "退休后的现金流怎么安排",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "如何构建防御性投资组合",
+    "normalized_query": "如何构建防御性投资组合",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "追求稳定分红的话怎么配",
+    "normalized_query": "追求稳定分红的话怎么配",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "多子女家庭的资产传承配置",
+    "normalized_query": "多子女家庭的资产传承配置",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "当前市场环境下怎么调仓",
+    "normalized_query": "当前市场环境下怎么调仓",
+    "intent": "Asset_Allocation"
+  },
+  {
+    "query": "帮我写一份养老规划书",
+    "normalized_query": "帮我写一份养老规划书",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "需要生成一份退休后的财务建议",
+    "normalized_query": "需要生成一份退休后的财务建议",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "给老人做个养老方案",
+    "normalized_query": "给老人做个养老方案",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "我想看看养老金的配置计划",
+    "normalized_query": "我想看看养老金的配置计划",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "生成一份针对50岁人群的养老建议书",
+    "normalized_query": "生成一份针对<num>岁人群的养老建议书",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "帮我整理一下养老投资方案",
+    "normalized_query": "帮我整理一下养老投资方案",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "出一份详细的养老规划报告",
+    "normalized_query": "出一份详细的养老规划报告",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "我需要一份个人养老财务分析",
+    "normalized_query": "我需要一份个人养老财务分析",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "帮我把养老计划写出来",
+    "normalized_query": "帮我把养老计划写出来",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "生成一份适合我的养老策略",
+    "normalized_query": "生成一份适合我的养老策略",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "我要做一份退休生活资金规划",
+    "normalized_query": "我要做一份退休生活资金规划",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "帮我起草一份养老建议书",
+    "normalized_query": "帮我起草一份养老建议书",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "出一份家庭养老财务方案",
+    "normalized_query": "出一份家庭养老财务方案",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "生成一份长期养老投资建议",
+    "normalized_query": "生成一份长期养老投资建议",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "帮我写个养老资产配置计划",
+    "normalized_query": "帮我写个养老资产配置计划",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "需要一份个性化的养老规划",
+    "normalized_query": "需要一份个性化的养老规划",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "生成一份稳健型养老方案",
+    "normalized_query": "生成一份稳健型养老方案",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "帮我制定一份养老储蓄计划",
+    "normalized_query": "帮我制定一份养老储蓄计划",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "出一份综合性的养老建议书",
+    "normalized_query": "出一份综合性的养老建议书",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "生成一份针对中产家庭的养老规划",
+    "normalized_query": "生成一份针对中产家庭的养老规划",
+    "intent": "Proposal_Generate"
+  },
+  {
+    "query": "这到底是个啥情况",
+    "normalized_query": "这到底是个啥情况",
+    "intent": "Unknown"
+  },
+  {
+    "query": "我不太明白你说的意思",
+    "normalized_query": "我不太明白你说的意思",
+    "intent": "Unknown"
+  },
+  {
+    "query": "能解释一下吗",
+    "normalized_query": "能解释一下吗",
+    "intent": "Unknown"
+  },
+  {
+    "query": "有点懵，再说说",
+    "normalized_query": "有点懵，再说说",
+    "intent": "Unknown"
+  },
+  {
+    "query": "这是怎么回事啊",
+    "normalized_query": "这是怎么回事啊",
+    "intent": "Unknown"
+  },
+  {
+    "query": "没看懂，换个说法",
+    "normalized_query": "没看懂，换个说法",
+    "intent": "Unknown"
+  },
+  {
+    "query": "具体指什么",
+    "normalized_query": "具体指什么",
+    "intent": "Unknown"
+  },
+  {
+    "query": "能不能详细点",
+    "normalized_query": "能不能详细点",
+    "intent": "Unknown"
+  },
+  {
+    "query": "这是什么意思呢",
+    "normalized_query": "这是什么意思呢",
+    "intent": "Unknown"
+  },
+  {
+    "query": "搞不清楚状况",
+    "normalized_query": "搞不清楚状况",
+    "intent": "Unknown"
+  },
+  {
+    "query": "再说一遍呗",
+    "normalized_query": "再说一遍呗",
+    "intent": "Unknown"
+  },
+  {
+    "query": "我有点糊涂了",
+    "normalized_query": "我有点糊涂了",
+    "intent": "Unknown"
+  },
+  {
+    "query": "到底咋回事",
+    "normalized_query": "到底咋回事",
+    "intent": "Unknown"
+  },
+  {
+    "query": "不太理解这个",
+    "normalized_query": "不太理解这个",
+    "intent": "Unknown"
+  },
+  {
+    "query": "能讲清楚点吗",
+    "normalized_query": "能讲清楚点吗",
+    "intent": "Unknown"
+  },
+  {
+    "query": "这是什么操作",
+    "normalized_query": "这是什么操作",
+    "intent": "Unknown"
+  },
+  {
+    "query": "感觉有点乱",
+    "normalized_query": "感觉有点乱",
+    "intent": "Unknown"
+  },
+  {
+    "query": "没听明白",
+    "normalized_query": "没听明白",
+    "intent": "Unknown"
+  },
+  {
+    "query": "具体是啥意思",
+    "normalized_query": "具体是啥意思",
+    "intent": "Unknown"
+  },
+  {
+    "query": "还是不懂",
+    "normalized_query": "还是不懂",
+    "intent": "Unknown"
+  }
+]
